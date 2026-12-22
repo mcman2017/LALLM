@@ -1,5 +1,7 @@
 # LALLM: Liberal Arts College for LLMs
 
+> **Status, December 2026.** The machine this ran on was destroyed in a fire on 13 December 2026, so clam-book.com and the training console are offline. What follows is the write-up as I submitted it to the hackathon in November 2026. The slides and screenshots below are what remains to look at; the code was never in this repository.
+
 My idea for the hack-a-thon was to see if I could make an open-weight LLM conscious.
 
 I needed a dense LLM that would run on my single DGX-SPARK machine,\
